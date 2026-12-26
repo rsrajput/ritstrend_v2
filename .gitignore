@@ -1,0 +1,14 @@
+/target
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.zip
+
+# Rust
+target/
+
+# Generated files
+data/
+reports/
+logs/
